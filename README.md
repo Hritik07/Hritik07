@@ -24,7 +24,7 @@
 ```json
 {
   "name"     : "Hritik Dua",
-  "degree"   : "B.Tech CSE — 3rd Year",
+  "degree"   : "B.Tech CSE — 4th Year",
   "location" : "Kanpur, India 🇮🇳",
   "role"     : "Lead Developer @ Vibezarurihai",
   "interests": ["Full-Stack Dev", "AI/ML", "Cybersecurity", "Blockchain"],
